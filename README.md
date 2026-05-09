@@ -13,3 +13,8 @@ The system orchestrates secure communication between external clients, a dedicat
 - Workflow-level error handling
 - Payload normalization and validation
 - Event-driven architecture
+
+## Links for the APIs 
+
+[Focus Tracker AI](https://github.com/Jesus24-Dev/Focus-Tracker-AI)
+[Signature Service](https://github.com/Jesus24-Dev/signature-service)
